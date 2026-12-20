@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">ListaryMac — 把 Listary 的极速搜索带到 macOS</title>
+  <desc id="heroDesc">ListaryMac 是一款 Rust 编写的原生 macOS 文件搜索启动器。按 ⌥Space 呼出搜索，输入 orbit 即可看到文件夹、图片与文档结果；右侧是搜索结果面板示意。</desc>
+
+  <defs>
+    <radialGradient id="heroGlow" cx="80%" cy="16%" r="68%">
+      <stop offset="0" stop-color="#5892FF" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#5892FF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#5892FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroAmber" cx="6%" cy="102%" r="46%">
+      <stop offset="0" stop-color="#F5B83D" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#F5B83D" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panelClip">
+      <rect x="656" y="44" width="496" height="332" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="420" rx="28" fill="#0E1118"/>
+  <rect width="1200" height="420" rx="28" fill="url(#heroGlow)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#heroAmber)"/>
+
+  <!-- Left: project title block -->
+  <g id="title-block">
+    <!-- Brand mark: magnifier + L -->
+    <g transform="translate(64 50)">
+      <rect width="32" height="32" rx="9" fill="#243352" stroke="#4E7EDB" stroke-width="1.4"/>
+      <circle cx="15" cy="14" r="6.2" fill="none" stroke="#F4F7FC" stroke-width="2.4"/>
+      <line x1="19.6" y1="18.6" x2="25" y2="24" stroke="#F4F7FC" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M13.2 10.9 V16.7 H17.7" fill="none" stroke="#F4F7FC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="108" y="73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="500" letter-spacing="1.2" fill="#9EA6B5">RUST · NATIVE macOS · FILE SEARCH LAUNCHER</text>
+
+    <text x="62" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="78" font-weight="760" letter-spacing="-2.2" fill="#F4F7FC">ListaryMac</text>
+
+    <text x="64" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="600" fill="#DCE6F7">把 Listary 的极速搜索带到 macOS</text>
+    <text x="64" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" fill="#9EA6B5">文件、应用、命令与 Quick Switch，一键呼出。</text>
+
+    <!-- Hotkey keycaps -->
+    <g id="hotkeys">
+      <rect x="64" y="292" width="98" height="44" rx="11" fill="#1A1D26" stroke="#3A4256" stroke-width="1.4"/>
+      <text x="113" y="320.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#E8EEFA">⌥ Space</text>
+      <text x="174" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" fill="#9EA6B5">呼出搜索</text>
+
+      <rect x="278" y="292" width="72" height="44" rx="11" fill="#1A1D26" stroke="#3A4256" stroke-width="1.4"/>
+      <text x="314" y="320.5" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#E8EEFA">⌥ G</text>
+      <text x="362" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" fill="#9EA6B5">快速切换</text>
+    </g>
+
+    <text x="64" y="383" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="17" letter-spacing="0.4" fill="#6C7484">v0.1.0   ·   MIT   ·   Apple Silicon   ·   egui 0.38</text>
+  </g>
+
+  <!-- Right: search panel drawn from the real ListaryMac UI -->
+  <g id="search-panel">
+    <rect x="668" y="57" width="496" height="332" rx="22" fill="#05070B" opacity="0.55"/>
+    <rect x="656" y="44" width="496" height="332" rx="22" fill="#14161D"/>
+    <rect x="656.75" y="44.75" width="494.5" height="330.5" rx="21.25" fill="none" stroke="#313644" stroke-width="1.5"/>
+
+    <g clip-path="url(#panelClip)">
+      <!-- Search bar -->
+      <circle cx="686" cy="75" r="7.5" fill="none" stroke="#9EA6B5" stroke-width="2.2"/>
+      <line x1="691.5" y1="80.5" x2="698" y2="87" stroke="#9EA6B5" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="712" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="24" font-weight="500" fill="#F0F3F9">orbit</text>
+      <rect x="770" y="64" width="2" height="23" rx="1" fill="#5892FF"/>
+      <text x="1128" y="81" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="17" fill="#6C7484">esc</text>
+      <line x1="656" y1="104" x2="1152" y2="104" stroke="#272C39" stroke-width="1.2"/>
+
+      <!-- Filter chips -->
+      <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" font-weight="500" text-anchor="middle">
+        <rect x="678" y="116" width="58" height="28" rx="14" fill="#2C3D61" stroke="#5892FF" stroke-width="1.2"/>
+        <text x="707" y="135.5" fill="#E6EEFF">全部</text>
+        <rect x="744" y="116" width="58" height="28" rx="14" fill="#1A1D26" stroke="#2A2F3D" stroke-width="1.2"/>
+        <text x="773" y="135.5" fill="#9EA6B5">文档</text>
+        <rect x="810" y="116" width="58" height="28" rx="14" fill="#1A1D26" stroke="#2A2F3D" stroke-width="1.2"/>
+        <text x="839" y="135.5" fill="#9EA6B5">图片</text>
+        <rect x="876" y="116" width="58" height="28" rx="14" fill="#1A1D26" stroke="#2A2F3D" stroke-width="1.2"/>
+        <text x="905" y="135.5" fill="#9EA6B5">应用</text>
+      </g>
+
+      <!-- Row 1: selected folder -->
+      <g id="row-folder">
+        <rect x="664" y="154" width="480" height="58" rx="12" fill="#243352" stroke="#4866A0" stroke-width="1.2"/>
+        <rect x="667" y="166" width="3" height="34" rx="1.5" fill="#5892FF"/>
+        <rect x="678" y="165" width="36" height="36" rx="10" fill="#F5B83D" fill-opacity="0.16" stroke="#F5B83D" stroke-opacity="0.38" stroke-width="1.2"/>
+        <rect x="688" y="176" width="11" height="6" rx="2" fill="#F5B83D"/>
+        <rect x="688" y="180" width="18" height="11" rx="2.5" fill="#F5B83D"/>
+        <line x1="688" y1="184" x2="706" y2="184" stroke="#3B2F14" stroke-width="1.2"/>
+        <rect x="726" y="163" width="58" height="26" rx="4" fill="#2E4E8A"/>
+        <text x="729" y="183.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="22" font-weight="650" fill="#E4EEFF">Orbit</text>
+        <text x="729" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#7D8698">~/ListaryDemo/Projects</text>
+        <text x="1130" y="183.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#9EA6B5">文件夹</text>
+      </g>
+
+      <!-- Row 2: image -->
+      <g id="row-image">
+        <rect x="678" y="225" width="36" height="36" rx="10" fill="#45C896" fill-opacity="0.16" stroke="#45C896" stroke-opacity="0.38" stroke-width="1.2"/>
+        <rect x="686" y="233" width="20" height="16" rx="3" fill="none" stroke="#45C896" stroke-width="2"/>
+        <circle cx="691.5" cy="238" r="1.9" fill="#45C896"/>
+        <path d="M687.5 246.5 L693 241 L697.5 244.5 L700.5 242 L705 246.5" fill="none" stroke="#45C896" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="726" y="223" width="58" height="26" rx="4" fill="#2E4E8A"/>
+        <text x="729" y="243.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="22" font-weight="650" fill="#F0F3F9"><tspan fill="#E4EEFF">Orbit</tspan><tspan> Cover.png</tspan></text>
+        <text x="729" y="263" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#7D8698">~/ListaryDemo/Projects/Orbit</text>
+        <text x="1130" y="243.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#9EA6B5">PNG · 197 KB</text>
+      </g>
+
+      <!-- Row 3: document -->
+      <g id="row-document">
+        <rect x="678" y="285" width="36" height="36" rx="10" fill="#56A0FF" fill-opacity="0.16" stroke="#56A0FF" stroke-opacity="0.38" stroke-width="1.2"/>
+        <rect x="688" y="291" width="16" height="22" rx="2.5" fill="#56A0FF"/>
+        <line x1="691.5" y1="298" x2="700.5" y2="298" stroke="#14161D" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="691.5" y1="302.5" x2="700.5" y2="302.5" stroke="#14161D" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="691.5" y1="307" x2="697" y2="307" stroke="#14161D" stroke-width="1.7" stroke-linecap="round"/>
+        <rect x="726" y="283" width="58" height="26" rx="4" fill="#2E4E8A"/>
+        <text x="729" y="303.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="22" font-weight="650" fill="#F0F3F9"><tspan fill="#E4EEFF">Orbit</tspan><tspan> Report.md</tspan></text>
+        <text x="729" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#7D8698">~/ListaryDemo/Projects/Orbit</text>
+        <text x="1130" y="303.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#9EA6B5">MD · 237 B</text>
+      </g>
+
+      <!-- Footer -->
+      <line x1="656" y1="344" x2="1152" y2="344" stroke="#232734" stroke-width="1.2"/>
+      <circle cx="682" cy="360" r="3.5" fill="#4ACE94"/>
+      <text x="693" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" fill="#6C7484">140,477 items indexed  ·  9.8 ms</text>
+      <text x="1130" y="366" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="16" fill="#6C7484">↑↓   ↵   ⌥P</text>
+    </g>
+  </g>
+
+  <!-- Outer hairline -->
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="27.25" fill="none" stroke="#252A38" stroke-width="1.5"/>
+</svg>
